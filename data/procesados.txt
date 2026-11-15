@@ -1025,3 +1025,8 @@
 2026-11-14_Heat_Pistons
 2026-11-14_Grizzlies_Nets
 2026-11-14_Timberwolves_Bulls
+2026-11-15_Celtics_Mavericks
+2026-11-15_Raptors_Knicks
+2026-11-15_Wizards_Rockets
+2026-11-15_Bucks_Hawks
+2026-11-15_Kings_Thunder
