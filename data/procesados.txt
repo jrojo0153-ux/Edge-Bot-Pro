@@ -1030,3 +1030,8 @@
 2026-11-15_Wizards_Rockets
 2026-11-15_Bucks_Hawks
 2026-11-15_Kings_Thunder
+2026-11-17_Nuggets_Suns
+2026-11-17_Manchester_City_Fulham
+2026-11-17_AFC_Bournemouth_Nottingham_Forest
+2026-11-17_Aston_Villa_Sunderland
+2026-11-17_Chelsea_Leeds_United
