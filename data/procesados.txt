@@ -1040,3 +1040,8 @@
 2026-11-18_Spurs_Pistons
 2026-11-18_Clippers_Jazz
 2026-11-18_Lakers_Hornets
+2026-11-18_Cavaliers_Grizzlies
+2026-11-18_Pacers_Rockets
+2026-11-18_Heat_Bucks
+2026-11-18_Magic_76ers
+2026-11-18_Nets_Bulls
