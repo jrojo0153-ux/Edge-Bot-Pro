@@ -1035,3 +1035,8 @@
 2026-11-17_AFC_Bournemouth_Nottingham_Forest
 2026-11-17_Aston_Villa_Sunderland
 2026-11-17_Chelsea_Leeds_United
+2026-11-18_Raptors_Knicks
+2026-11-18_Timberwolves_Trail_Blazers
+2026-11-18_Spurs_Pistons
+2026-11-18_Clippers_Jazz
+2026-11-18_Lakers_Hornets
