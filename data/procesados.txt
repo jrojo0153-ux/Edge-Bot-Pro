@@ -1050,3 +1050,8 @@
 2026-11-20_Timberwolves_Knicks
 2026-11-20_Spurs_Clippers
 2026-11-20_Puebla_Atlético_de_San_Luis
+2026-11-20_Hawks_Hornets
+2026-11-20_Nets_Magic
+2026-11-20_Cavaliers_Pacers
+2026-11-20_Pistons_Raptors
+2026-11-20_Bulls_Wizards
