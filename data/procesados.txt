@@ -1055,3 +1055,8 @@
 2026-11-20_Cavaliers_Pacers
 2026-11-20_Pistons_Raptors
 2026-11-20_Bulls_Wizards
+2026-11-21_Knicks_Trail_Blazers
+2026-11-21_Mavericks_Clippers
+2026-11-21_Timberwolves_Grizzlies
+2026-11-21_Spurs_Pelicans
+2026-11-21_Kings_Celtics
