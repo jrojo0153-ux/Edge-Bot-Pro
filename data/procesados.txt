@@ -1060,3 +1060,8 @@
 2026-11-21_Timberwolves_Grizzlies
 2026-11-21_Spurs_Pelicans
 2026-11-21_Kings_Celtics
+2026-11-22_Heat_Thunder
+2026-11-22_Wizards_Magic
+2026-11-22_Bulls_Nuggets
+2026-11-22_Jazz_Mavericks
+2026-11-22_Knicks_Pacers
