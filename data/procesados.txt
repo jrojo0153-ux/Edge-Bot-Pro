@@ -1070,3 +1070,8 @@
 2026-11-25_Monterrey_América
 2026-11-25_Nottingham_Forest_Chelsea
 2026-11-25_Levante_Racing_Santander
+2026-11-26_Rockets_Suns
+2026-11-26_Warriors_Kings
+2026-11-26_Trail_Blazers_Spurs
+2026-11-26_Monterrey_América
+2026-11-26_Nottingham_Forest_Chelsea
