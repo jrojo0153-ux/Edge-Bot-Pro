@@ -1075,3 +1075,8 @@
 2026-11-26_Trail_Blazers_Spurs
 2026-11-26_Monterrey_América
 2026-11-26_Nottingham_Forest_Chelsea
+2026-11-27_Knicks_Heat
+2026-11-27_Pistons_Bucks
+2026-11-27_Pacers_76ers
+2026-11-27_Raptors_Nets
+2026-11-27_Celtics_Hawks
