@@ -1080,3 +1080,8 @@
 2026-11-27_Pacers_76ers
 2026-11-27_Raptors_Nets
 2026-11-27_Celtics_Hawks
+2026-11-28_Celtics_Hawks
+2026-11-28_Timberwolves_Grizzlies
+2026-11-28_Suns_Mavericks
+2026-11-28_Spurs_Lakers
+2026-11-28_Jazz_Nuggets
