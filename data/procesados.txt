@@ -1085,3 +1085,8 @@
 2026-11-28_Suns_Mavericks
 2026-11-28_Spurs_Lakers
 2026-11-28_Jazz_Nuggets
+2026-11-28_Bulls_Pacers
+2026-11-28_Bucks_Thunder
+2026-11-28_Rockets_76ers
+2026-11-28_Atlas_Toluca
+2026-11-28_América_Monterrey
