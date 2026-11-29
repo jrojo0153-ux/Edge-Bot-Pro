@@ -1090,3 +1090,8 @@
 2026-11-28_Rockets_76ers
 2026-11-28_Atlas_Toluca
 2026-11-28_América_Monterrey
+2026-11-29_Warriors_Clippers
+2026-11-29_Kings_Timberwolves
+2026-11-29_Reds_Guardians
+2026-11-29_Diamondbacks_Rockies
+2026-11-29_Astros_Nationals
