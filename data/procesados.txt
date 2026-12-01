@@ -1095,3 +1095,8 @@
 2026-11-29_Reds_Guardians
 2026-11-29_Diamondbacks_Rockies
 2026-11-29_Astros_Nationals
+2026-12-01_Reds_Guardians
+2026-12-01_Pirates_Blue_Jays
+2026-12-01_Tigers_Phillies
+2026-12-01_Orioles_Braves
+2026-12-01_Blue_Jays_Yankees
