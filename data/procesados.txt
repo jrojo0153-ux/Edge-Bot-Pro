@@ -1100,3 +1100,8 @@
 2026-12-01_Tigers_Phillies
 2026-12-01_Orioles_Braves
 2026-12-01_Blue_Jays_Yankees
+2026-12-02_Reds_Guardians
+2026-12-02_Pirates_Blue_Jays
+2026-12-02_Tigers_Phillies
+2026-12-02_Orioles_Braves
+2026-12-02_Blue_Jays_Yankees
