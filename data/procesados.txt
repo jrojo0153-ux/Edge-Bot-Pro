@@ -1110,3 +1110,8 @@
 2026-12-03_Trail_Blazers_Jazz
 2026-12-03_Reds_Guardians
 2026-12-03_Pirates_Blue_Jays
+2026-12-05_Mavericks_Spurs
+2026-12-05_Reds_Guardians
+2026-12-05_Pirates_Blue_Jays
+2026-12-05_Tigers_Phillies
+2026-12-05_Orioles_Braves
