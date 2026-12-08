@@ -1125,3 +1125,8 @@
 2026-12-06_Nuggets_Kings
 2026-12-06_Reds_Guardians
 2026-12-06_Pirates_Blue_Jays
+2026-12-08_Reds_Guardians
+2026-12-08_Pirates_Blue_Jays
+2026-12-08_Tigers_Phillies
+2026-12-08_Orioles_Braves
+2026-12-08_Blue_Jays_Yankees
