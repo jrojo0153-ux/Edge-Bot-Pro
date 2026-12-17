@@ -1175,3 +1175,8 @@
 2026-12-16_Pistons_Suns
 2026-12-16_Pacers_Warriors
 2026-12-16_Magic_Cavaliers
+2026-12-17_Pacers_Trail_Blazers
+2026-12-17_76ers_Mavericks
+2026-12-17_Nuggets_Hawks
+2026-12-17_Reds_Guardians
+2026-12-17_Pirates_Blue_Jays
