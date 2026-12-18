@@ -1180,3 +1180,8 @@
 2026-12-17_Nuggets_Hawks
 2026-12-17_Reds_Guardians
 2026-12-17_Pirates_Blue_Jays
+2026-12-18_Hornets_Thunder
+2026-12-18_Wizards_Knicks
+2026-12-18_Raptors_Warriors
+2026-12-18_Celtics_Jazz
+2026-12-18_Nets_Magic
