@@ -1190,3 +1190,8 @@
 2026-12-19_Mavericks_Bulls
 2026-12-19_Nuggets_Lakers
 2026-12-19_Reds_Guardians
+2026-12-20_Grizzlies_Suns
+2026-12-20_Cavaliers_Jazz
+2026-12-20_Heat_Kings
+2026-12-20_Hawks_Thunder
+2026-12-20_Pelicans_Spurs
