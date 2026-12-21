@@ -1195,3 +1195,8 @@
 2026-12-20_Heat_Kings
 2026-12-20_Hawks_Thunder
 2026-12-20_Pelicans_Spurs
+2026-12-21_Hornets_76ers
+2026-12-21_Cavaliers_Knicks
+2026-12-21_Magic_Kings
+2026-12-21_Nets_Trail_Blazers
+2026-12-21_Heat_Bulls
