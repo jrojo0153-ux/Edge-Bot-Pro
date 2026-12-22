@@ -1200,3 +1200,8 @@
 2026-12-21_Magic_Kings
 2026-12-21_Nets_Trail_Blazers
 2026-12-21_Heat_Bulls
+2026-12-22_Wizards_Raptors
+2026-12-22_Thunder_Pistons
+2026-12-22_Warriors_Mavericks
+2026-12-22_Reds_Guardians
+2026-12-22_Pirates_Blue_Jays
