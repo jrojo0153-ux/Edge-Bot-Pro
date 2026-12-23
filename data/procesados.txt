@@ -1205,3 +1205,8 @@
 2026-12-22_Warriors_Mavericks
 2026-12-22_Reds_Guardians
 2026-12-22_Pirates_Blue_Jays
+2026-12-23_Hawks_Pistons
+2026-12-23_Magic_Hornets
+2026-12-23_Wizards_Cavaliers
+2026-12-23_Celtics_Trail_Blazers
+2026-12-23_Nets_Spurs
