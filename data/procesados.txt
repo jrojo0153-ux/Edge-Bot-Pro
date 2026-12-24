@@ -1210,3 +1210,8 @@
 2026-12-23_Wizards_Cavaliers
 2026-12-23_Celtics_Trail_Blazers
 2026-12-23_Nets_Spurs
+2026-12-24_Knicks_Spurs
+2026-12-24_Celtics_Heat
+2026-12-24_Lakers_76ers
+2026-12-24_Timberwolves_Thunder
+2026-12-24_Warriors_Nuggets
