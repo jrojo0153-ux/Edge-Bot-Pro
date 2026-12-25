@@ -1215,3 +1215,8 @@
 2026-12-24_Lakers_76ers
 2026-12-24_Timberwolves_Thunder
 2026-12-24_Warriors_Nuggets
+2026-12-25_Timberwolves_Thunder
+2026-12-25_Warriors_Nuggets
+2026-12-25_Reds_Guardians
+2026-12-25_Pirates_Blue_Jays
+2026-12-25_Tigers_Phillies
