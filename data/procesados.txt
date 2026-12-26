@@ -1220,3 +1220,8 @@
 2026-12-25_Reds_Guardians
 2026-12-25_Pirates_Blue_Jays
 2026-12-25_Tigers_Phillies
+2026-12-26_Jazz_Pacers
+2026-12-26_Nets_Pelicans
+2026-12-26_Magic_Raptors
+2026-12-26_Bulls_Pistons
+2026-12-26_Mavericks_Suns
