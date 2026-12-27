@@ -1225,3 +1225,8 @@
 2026-12-26_Magic_Raptors
 2026-12-26_Bulls_Pistons
 2026-12-26_Mavericks_Suns
+2026-12-27_Cavaliers_Wizards
+2026-12-27_Heat_Hornets
+2026-12-27_Knicks_Nets
+2026-12-27_Magic_Bucks
+2026-12-27_Kings_Jazz
