@@ -1235,3 +1235,8 @@
 2026-12-29_Reds_Guardians
 2026-12-29_Pirates_Blue_Jays
 2026-12-29_Tigers_Phillies
+2026-12-29_Hawks_Bulls
+2026-12-29_Hornets_Magic
+2026-12-29_Pacers_Clippers
+2026-12-29_Mavericks_Heat
+2026-12-29_Grizzlies_Spurs
