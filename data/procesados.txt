@@ -1230,3 +1230,8 @@
 2026-12-27_Knicks_Nets
 2026-12-27_Magic_Bucks
 2026-12-27_Kings_Jazz
+2026-12-29_Suns_Warriors
+2026-12-29_Nuggets_Timberwolves
+2026-12-29_Reds_Guardians
+2026-12-29_Pirates_Blue_Jays
+2026-12-29_Tigers_Phillies
