@@ -1240,3 +1240,8 @@
 2026-12-29_Pacers_Clippers
 2026-12-29_Mavericks_Heat
 2026-12-29_Grizzlies_Spurs
+2026-12-30_Pistons_Pelicans
+2026-12-30_Raptors_Wizards
+2026-12-30_Bulls_Celtics
+2026-12-30_Suns_76ers
+2026-12-30_Jazz_Knicks
