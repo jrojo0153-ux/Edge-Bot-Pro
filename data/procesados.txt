@@ -1245,3 +1245,8 @@
 2026-12-30_Bulls_Celtics
 2026-12-30_Suns_76ers
 2026-12-30_Jazz_Knicks
+2026-12-31_Kings_Nets
+2026-12-31_Pelicans_Lakers
+2026-12-31_Thunder_Heat
+2026-12-31_Suns_Knicks
+2026-12-31_Reds_Guardians
