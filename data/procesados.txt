@@ -1250,3 +1250,8 @@
 2026-12-31_Thunder_Heat
 2026-12-31_Suns_Knicks
 2026-12-31_Reds_Guardians
+2027-01-01_Pistons_Magic
+2027-01-01_Raptors_Clippers
+2027-01-01_Bucks_76ers
+2027-01-01_Rockets_Mavericks
+2027-01-01_Jazz_Celtics
